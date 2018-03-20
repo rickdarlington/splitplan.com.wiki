@@ -1,3 +1,9 @@
+**Wondering what this is?  It's the content you see as your first note when you start a new SplitPlan account!**
+
+I've saved it here so you can refer to it even if you delete that first note.  It's also a decent, if incomplete, intro to some of the functions of SplitPlan.
+
+***
+
 _Hi there, welcome to SplitPlan!_
 
 This is just an introductory note to help you get acquainted. Notes are _fully editable_, so if you already know all of this stuff you can delete the note contents by _selecting all_ and then _pressing delete_. If not, read on!
@@ -37,6 +43,5 @@ You can even _drag+drop_ between Months and Weeks in the Split View, or between 
 Well, that's a pretty long overview, so don't let us keep you from getting started! If you have questions or need help, we're always here for you! Email us any time at help@splitplan.com
 
 Happy Planning!
-
 :)
 
