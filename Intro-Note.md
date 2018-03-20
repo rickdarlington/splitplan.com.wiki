@@ -10,25 +10,27 @@ When you're editing a note, you can highlight text to get the Note Formatting Me
 
 That's enough about notes, let's talk about the rest of the application...
 
-You're looking at the default view you'll see every time you log in, it's called the Month View. You can navigate between months using the dropdown menu, or by clicking Back a Month or Forward a month.  Hover on the menu above (not this picture of it!) for hints.
+You're looking at the default view you'll see every time you log in, it's called the Month View. You can navigate between months using the dropdown menu, or by clicking Back a Month or Forward a month.  Hover on the menu above [[https://github.com/rickdarlington/splitplan.com/blob/master/img/nav_bar.png|alt=Nav bar]] (not this picture of it!) for hints.
 
 Change your view by clicking one of the four View Options in the top menu.
 
-As you can see here, the current view is highlighted.
+[[https://github.com/rickdarlington/splitplan.com/blob/master/img/view_select.png|alt=View Select]] As you can see here, the current view is highlighted.
 
 Now for the fun part!
 
-Months and Weeks are all about Items. Items could be an appointment, a todo, a reminder, or whatever else you want. Hovering over a week or month row will highlight the row. Clicking will bring up the New Item box. 
+Months and Weeks are all about Items. Items could be an appointment, a todo, a reminder, or whatever else you want. Hovering over a week or month row will highlight the row. Clicking will bring up the New Item box. [[https://github.com/rickdarlington/splitplan.com/blob/master/img/create_item.png|alt=New item bar]]
 Just type some text and hit enter and you've created an item. Change your mind? Hit escape to cancel. Want to add lots of Items in a row? Use Tab. 
-
-
 
 Items might look familiar if you've used other project management software, some people might call them "tags" - but ours are more powerful.  You can set the status on an item by clicking its checkbox. There are three options that can mean whatever you want. I think of them as "not done" "done" and "cancelled" - but you can make up other names if you want! 
 
+[[https://github.com/rickdarlington/splitplan.com/blob/master/img/done_item.png|alt=Done item]]
+
 Once you've created some items, you might want to change them. Click an item to put it in Edit Mode. 
-Here you can update the item text. Hit Escape to cancel or Enter to save. Click the 'x' to delete. Click the Link button () to show the item on both the Month view and Week view. I don't link everything, but maybe you will want to. We'll have a setting for that soon!
+Here you can update the item text. Hit Escape to cancel or Enter to save. Click the 'x' to delete. Click the Link button ([[https://github.com/rickdarlington/splitplan.com/blob/master/img/link_image.png|alt=Link button]]) to show the item on both the Month view and Week view. I don't link everything, but maybe you will want to. We'll have a setting for that soon! [[https://github.com/rickdarlington/splitplan.com/blob/master/img/editing_image.png|alt=Editing image]]
 
 Finally, the Future View. It's a great way to plan stuff you're not quite ready to do yet. Just stick in items and you can easily add them to your schedule when you're ready to tackle them. Oh, Did I forget to mention that you can drag+drop items?  
+
+[[https://github.com/rickdarlington/splitplan.com/blob/master/img/drag_n_drop.png|alt=Drag 'n Drop]]
 
 You can even drag+drop between Months and Weeks in the Split View, or between Future and this month in the Future View. That's how you can move stuff around without deleting and adding all the time.
 
